@@ -1,0 +1,1019 @@
+{
+ "models": [
+  {
+   "name": "AdminUser",
+   "fields": [
+    {
+     "n": "id",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": true,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "name",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "email",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": true,
+     "rel": false
+    },
+    {
+     "n": "passwordHash",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "role",
+     "t": "AdminRole",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "createdAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "updatedAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    }
+   ],
+   "indexes": 0
+  },
+  {
+   "name": "Destination",
+   "fields": [
+    {
+     "n": "id",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": true,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "slug",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": true,
+     "rel": false
+    },
+    {
+     "n": "country",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "city",
+     "t": "String",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "summary",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "description",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "heroImageUrl",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "startingPrice",
+     "t": "Int",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "rating",
+     "t": "Float",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "category",
+     "t": "TripCategory",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "featured",
+     "t": "Boolean",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "published",
+     "t": "Boolean",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "createdAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "updatedAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "packages",
+     "t": "TourPackage",
+     "opt": false,
+     "list": true,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "bookings",
+     "t": "Booking",
+     "opt": false,
+     "list": true,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    }
+   ],
+   "indexes": 2
+  },
+  {
+   "name": "TourPackage",
+   "fields": [
+    {
+     "n": "id",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": true,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "slug",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": true,
+     "rel": false
+    },
+    {
+     "n": "title",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "category",
+     "t": "PackageCategory",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "destinationId",
+     "t": "String",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "destination",
+     "t": "Destination",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": true
+    },
+    {
+     "n": "durationDays",
+     "t": "Int",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "price",
+     "t": "Int",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "rating",
+     "t": "Float",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "heroImageUrl",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "itinerarySummary",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "accommodation",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "transportation",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "meals",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "tourGuideIncluded",
+     "t": "Boolean",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "featured",
+     "t": "Boolean",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "published",
+     "t": "Boolean",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "createdAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "updatedAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "bookings",
+     "t": "Booking",
+     "opt": false,
+     "list": true,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    }
+   ],
+   "indexes": 2
+  },
+  {
+   "name": "Booking",
+   "fields": [
+    {
+     "n": "id",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": true,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "reference",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": true,
+     "rel": false
+    },
+    {
+     "n": "status",
+     "t": "BookingStatus",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "destinationId",
+     "t": "String",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "destination",
+     "t": "Destination",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": true
+    },
+    {
+     "n": "packageId",
+     "t": "String",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "tourPackage",
+     "t": "TourPackage",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": true
+    },
+    {
+     "n": "travelDate",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "returnDate",
+     "t": "DateTime",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "travelers",
+     "t": "Int",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "roomPreference",
+     "t": "String",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "specialRequests",
+     "t": "String",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "fullName",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "email",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "phone",
+     "t": "String",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "estimatedTotal",
+     "t": "Int",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "createdAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "updatedAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    }
+   ],
+   "indexes": 2
+  },
+  {
+   "name": "BlogPost",
+   "fields": [
+    {
+     "n": "id",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": true,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "slug",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": true,
+     "rel": false
+    },
+    {
+     "n": "title",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "excerpt",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "content",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "coverImageUrl",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "category",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "readMinutes",
+     "t": "Int",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "published",
+     "t": "Boolean",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "publishedAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "createdAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "updatedAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    }
+   ],
+   "indexes": 2
+  },
+  {
+   "name": "GalleryImage",
+   "fields": [
+    {
+     "n": "id",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": true,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "imageUrl",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "caption",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "category",
+     "t": "GalleryCategory",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "createdAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    }
+   ],
+   "indexes": 1
+  },
+  {
+   "name": "Testimonial",
+   "fields": [
+    {
+     "n": "id",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": true,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "name",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "role",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "quote",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "photoUrl",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "rating",
+     "t": "Int",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "published",
+     "t": "Boolean",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "createdAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    }
+   ],
+   "indexes": 0
+  },
+  {
+   "name": "Inquiry",
+   "fields": [
+    {
+     "n": "id",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": true,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "fullName",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "email",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "phone",
+     "t": "String",
+     "opt": true,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "subject",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "message",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "status",
+     "t": "InquiryStatus",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "createdAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    }
+   ],
+   "indexes": 1
+  },
+  {
+   "name": "NewsletterSubscriber",
+   "fields": [
+    {
+     "n": "id",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": true,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "email",
+     "t": "String",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": true,
+     "rel": false
+    },
+    {
+     "n": "subscribedAt",
+     "t": "DateTime",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    },
+    {
+     "n": "active",
+     "t": "Boolean",
+     "opt": false,
+     "list": false,
+     "pk": false,
+     "uq": false,
+     "rel": false
+    }
+   ],
+   "indexes": 0
+  }
+ ],
+ "enums": [
+  {
+   "name": "AdminRole",
+   "values": [
+    "SUPER_ADMIN",
+    "EDITOR"
+   ]
+  },
+  {
+   "name": "TripCategory",
+   "values": [
+    "BEACH",
+    "ADVENTURE",
+    "LUXURY",
+    "FAMILY",
+    "HONEYMOON",
+    "BUDGET",
+    "CULTURE"
+   ]
+  },
+  {
+   "name": "PackageCategory",
+   "values": [
+    "STUDENT",
+    "FAMILY",
+    "CORPORATE",
+    "LUXURY",
+    "ADVENTURE",
+    "PILGRIMAGE",
+    "EDUCATIONAL"
+   ]
+  },
+  {
+   "name": "BookingStatus",
+   "values": [
+    "PENDING",
+    "CONFIRMED",
+    "CANCELLED",
+    "COMPLETED"
+   ]
+  },
+  {
+   "name": "GalleryCategory",
+   "values": [
+    "NATURE",
+    "CITIES",
+    "ADVENTURE",
+    "BEACH",
+    "CULTURE",
+    "WILDLIFE",
+    "LUXURY"
+   ]
+  },
+  {
+   "name": "InquiryStatus",
+   "values": [
+    "NEW",
+    "IN_PROGRESS",
+    "RESOLVED"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "from": "TourPackage",
+   "to": "Destination",
+   "field": "destination"
+  },
+  {
+   "from": "Booking",
+   "to": "Destination",
+   "field": "destination"
+  },
+  {
+   "from": "Booking",
+   "to": "TourPackage",
+   "field": "tourPackage"
+  }
+ ]
+}
